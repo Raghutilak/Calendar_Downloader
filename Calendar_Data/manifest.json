@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated": "2026-10-01T03:52:47Z",
+  "generated": "2026-11-01T04:02:27Z",
   "latestYear": 2027,
   "years": [
     2026,
@@ -106,8 +106,8 @@
     {
       "name": "Austin",
       "country": "United States of America",
-      "lat": 30.271129,
-      "lon": -97.7437,
+      "lat": 30.264926,
+      "lon": -97.747409,
       "timezone": "America/Chicago"
     },
     {
@@ -274,8 +274,8 @@
     {
       "name": "Budapest",
       "country": "Hungary",
-      "lat": 47.497879,
-      "lon": 19.040238,
+      "lat": 47.481849,
+      "lon": 19.144905,
       "timezone": "Europe/Budapest"
     },
     {
@@ -414,8 +414,8 @@
     {
       "name": "Delhi",
       "country": "India",
-      "lat": 28.666453,
-      "lon": 77.216978,
+      "lat": 28.632803,
+      "lon": 77.219771,
       "timezone": "Asia/Kolkata"
     },
     {
@@ -729,8 +729,8 @@
     {
       "name": "Los Angeles",
       "country": "United States of America",
-      "lat": 34.053691,
-      "lon": -118.242766,
+      "lat": 34.053692,
+      "lon": -118.242768,
       "timezone": "America/Los_Angeles"
     },
     {
@@ -750,8 +750,8 @@
     {
       "name": "Madras",
       "country": "India",
-      "lat": 13.083694,
-      "lon": 80.270186,
+      "lat": 13.080091,
+      "lon": 80.280798,
       "timezone": "Asia/Kolkata"
     },
     {
@@ -918,15 +918,15 @@
     {
       "name": "Nairobi",
       "country": "Kenya",
-      "lat": -1.289001,
-      "lon": 36.817281,
+      "lat": -1.302398,
+      "lon": 36.828851,
       "timezone": "Africa/Nairobi"
     },
     {
       "name": "New Orleans",
       "country": "United States of America",
-      "lat": 29.956142,
-      "lon": -90.073393,
+      "lat": 29.957466,
+      "lon": -90.062949,
       "timezone": "America/Chicago"
     },
     {
@@ -953,8 +953,8 @@
     {
       "name": "Novosibirsk",
       "country": "Russia",
-      "lat": 54.967815,
-      "lon": 82.951599,
+      "lat": 55.028831,
+      "lon": 82.922689,
       "timezone": "Asia/Novosibirsk"
     },
     {
@@ -1184,8 +1184,8 @@
     {
       "name": "San Jose",
       "country": "Costa Rica",
-      "lat": 9.932771,
-      "lon": -84.079614,
+      "lat": 9.932737,
+      "lon": -84.079668,
       "timezone": "America/Costa_Rica"
     },
     {
@@ -1247,8 +1247,8 @@
     {
       "name": "Skopje",
       "country": "Macedonia",
-      "lat": 41.996216,
-      "lon": 21.431894,
+      "lat": 41.996205,
+      "lon": 21.431888,
       "timezone": "Europe/Skopje"
     },
     {
@@ -1485,8 +1485,8 @@
     {
       "name": "Wilmington",
       "country": "United States of America",
-      "lat": 39.745947,
-      "lon": -75.546589,
+      "lat": 39.738331,
+      "lon": -75.552747,
       "timezone": "America/New_York"
     },
     {
