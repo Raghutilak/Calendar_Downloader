@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated": "2026-11-01T04:02:27Z",
+  "generated": "2026-12-01T13:59:57Z",
   "latestYear": 2027,
   "years": [
     2026,
@@ -414,8 +414,8 @@
     {
       "name": "Delhi",
       "country": "India",
-      "lat": 28.632803,
-      "lon": 77.219771,
+      "lat": 28.666453,
+      "lon": 77.216978,
       "timezone": "Asia/Kolkata"
     },
     {
@@ -1247,8 +1247,8 @@
     {
       "name": "Skopje",
       "country": "Macedonia",
-      "lat": 41.996205,
-      "lon": 21.431888,
+      "lat": 41.996092,
+      "lon": 21.431701,
       "timezone": "Europe/Skopje"
     },
     {
@@ -1415,8 +1415,8 @@
     {
       "name": "Utrecht",
       "country": "Netherlands",
-      "lat": 52.090701,
-      "lon": 5.121563,
+      "lat": 52.084192,
+      "lon": 5.098803,
       "timezone": "Europe/Amsterdam"
     },
     {
