@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated": "2026-12-01T13:59:57Z",
+  "generated": "2027-01-01T05:10:14Z",
   "latestYear": 2027,
   "years": [
     2026,
@@ -330,8 +330,8 @@
     {
       "name": "Charleston ",
       "country": "United States of America",
-      "lat": 32.788436,
-      "lon": -79.939931,
+      "lat": 32.82101,
+      "lon": -79.956115,
       "timezone": "America/New_York"
     },
     {
@@ -414,8 +414,8 @@
     {
       "name": "Delhi",
       "country": "India",
-      "lat": 28.666453,
-      "lon": 77.216978,
+      "lat": 28.632803,
+      "lon": 77.219771,
       "timezone": "Asia/Kolkata"
     },
     {
@@ -519,8 +519,8 @@
     {
       "name": "Gdansk",
       "country": "Poland",
-      "lat": 54.428803,
-      "lon": 18.798327,
+      "lat": 54.348291,
+      "lon": 18.654023,
       "timezone": "Europe/Warsaw"
     },
     {
@@ -1002,8 +1002,8 @@
     {
       "name": "Paris",
       "country": "France",
-      "lat": 48.85889,
-      "lon": 2.320041,
+      "lat": 48.853495,
+      "lon": 2.348391,
       "timezone": "Europe/Paris"
     },
     {
@@ -1121,8 +1121,8 @@
     {
       "name": "Rio de Janeiro",
       "country": "Brazil",
-      "lat": -22.911014,
-      "lon": -43.209373,
+      "lat": -22.938153,
+      "lon": -43.463841,
       "timezone": "America/Sao_Paulo"
     },
     {
@@ -1184,8 +1184,8 @@
     {
       "name": "San Jose",
       "country": "Costa Rica",
-      "lat": 9.932737,
-      "lon": -84.079668,
+      "lat": 9.932771,
+      "lon": -84.079614,
       "timezone": "America/Costa_Rica"
     },
     {
@@ -1247,15 +1247,15 @@
     {
       "name": "Skopje",
       "country": "Macedonia",
-      "lat": 41.996092,
-      "lon": 21.431701,
+      "lat": 41.996205,
+      "lon": 21.431888,
       "timezone": "Europe/Skopje"
     },
     {
       "name": "Smolensk",
       "country": "Russia",
-      "lat": 54.781406,
-      "lon": 32.046126,
+      "lat": 54.77897,
+      "lon": 32.047181,
       "timezone": "Europe/Moscow"
     },
     {
